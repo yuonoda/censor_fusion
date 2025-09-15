@@ -1,0 +1,26 @@
+name,unit,source,category,description
+elapsed_ns,ns,Android elapsedRealtimeNanos,time,端末起動からの単調増加ナノ秒。マージの基準時刻。壁時計とは独立。
+t_sec,s,generated,time,先頭サンプルを0とした相対時間（秒）。解析・可視化用。
+utc_ms,ms,GNSS Fix,time,UTCの絶対時刻（エポックミリ秒）。GNSS由来に統一し前方補完。
+accel_x,m/s^2,UncalAccel,imu,未補正加速度（端末座標：X=右）。重力を含む。バイアス補正推奨。
+accel_y,m/s^2,UncalAccel,imu,未補正加速度（端末座標：Y=上）。重力を含む。バイアス補正推奨。
+accel_z,m/s^2,UncalAccel,imu,未補正加速度（端末座標：Z=画面手前）。重力を含む。バイアス補正推奨。
+accel_bias_x,m/s^2,UncalAccel,imu,OS/端末推定の加速度バイアスX。
+accel_bias_y,m/s^2,UncalAccel,imu,OS/端末推定の加速度バイアスY。
+accel_bias_z,m/s^2,UncalAccel,imu,OS/端末推定の加速度バイアスZ。
+gyro_x,rad/s,UncalGyro,imu,未補正角速度（端末座標X）。ドリフトを含む。
+gyro_y,rad/s,UncalGyro,imu,未補正角速度（端末座標Y）。ドリフトを含む。
+gyro_z,rad/s,UncalGyro,imu,未補正角速度（端末座標Z）。ドリフトを含む。
+gyro_bias_x,rad/s,UncalGyro,imu,OS/端末推定の角速度バイアスX。
+gyro_bias_y,rad/s,UncalGyro,imu,OS/端末推定の角速度バイアスY。
+gyro_bias_z,rad/s,UncalGyro,imu,OS/端末推定の角速度バイアスZ。
+yaw_deg,deg,OrientationDeg,attitude,方位角（ヨー）。多くは磁北基準（端末依存で真北補正される場合あり）。
+pitch_deg,deg,OrientationDeg,attitude,ピッチ角。
+roll_deg,deg,OrientationDeg,attitude,ロール角。
+lat_deg,deg,GNSS Fix,gnss,緯度（WGS‑84）。
+lon_deg,deg,GNSS Fix,gnss,経度（WGS‑84）。
+alt_m,m,GNSS Fix,gnss,楕円体高（WGS‑84）。海抜（ジオイド高）ではない点に注意。
+speed_mps,m/s,GNSS Fix,gnss,地表水平速度の推定。
+bearing_deg,deg,GNSS Fix,gnss,進行方位。真北/磁北は端末依存。
+acc_h_m,m,GNSS Fix,gnss,水平方向の位置精度推定（多くは1σ相当）。
+acc_v_m,m,GNSS Fix,gnss,鉛直方向の位置精度推定（多くは1σ相当）。
